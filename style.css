@@ -1,0 +1,350 @@
+/* 
+    Theme Name: VIVAIO - Template: NOVA
+    Theme URI: https://bootstrapmade.com/nova-bootstrap-business-template/
+    Author: BootstrapMade.com - Developer: Nguyen Tien Hieu - Mentor: Bui Manh Duc
+    Author URI: https://buimanhduc.com/
+    License: GNU General Public License v2 or later
+    License URI: https://bootstrapmade.com/license/
+    Tag: wordpress, buimanhduc, customize theme
+    Text Domain: vivaio
+    Language Domain: /lang
+    Version: 1.0
+*/
+
+/* .header{
+    width: 100% !important;
+    padding: 0px !important;
+    background-color: #FFF !important;
+}
+.navmenu a{
+    display: block;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: rgb(59, 113, 202) !important;
+}
+.navmenu a:hover{
+    background-color: #FFF !important;
+} */
+
+.mobile-nav-toggle{
+    color: #000 !important;
+}
+.menu-h{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.navmenu .menu-item-has-children::after {
+    color: #000 !important;
+}
+.header{
+    width: 100% !important;
+    padding: 0px !important;
+    background-color: #FFF !important;
+}
+.scrolled .header{
+    background-color: #FFF;
+}
+header .container-fluid.container-xl.position-relative.d-flex.align-items-center.justify-content-between .navmenu a {
+    color: #000;
+}
+.scrolled header .container-fluid.container-xl.position-relative.d-flex.align-items-center.justify-content-between .navmenu a{
+    color: #000 !important;
+}
+.navmenu ul.sub-menu{
+    display: none;
+    flex-direction: column;
+}
+.navmenu .menu-item-has-children{
+    position: relative;
+    display: flex;
+    align-items: center;
+    
+}
+.navmenu .menu-item-has-children a{
+    margin-right: -15px;
+}
+.navmenu .menu-item-has-children::after{
+    content: "\f282";
+    display: inline-block;
+    color: var(--nav-color);
+    font-family: bootstrap-icons !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    vertical-align: -.125em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.gt_white_content{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.navmenu .menu-item-has-children:hover:after{
+    color: #fff;
+}
+.navmenu li.menu-item-has-children:hover ul.sub-menu{
+    display: flex !important;
+    position: absolute;
+    top: 40px;
+    left: 0;
+    align-items: flex-start;
+    background-color: #fff;
+}
+.navmenu li.menu-item-has-children:hover ul.sub-menu>li>a{
+    color: #000;
+}
+.hieu-container{
+    display: flex;
+}
+.hieu-toggles>a{
+    width: 100%;
+}
+
+.gt_white_content {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 181px;
+    height: 324px;
+    margin: -162px 0 0 -90.5px;
+    padding: 6px 16px;
+    background-color: white;
+    color: black;
+    z-index: 19881205;
+    overflow: auto;
+    text-align: left;
+}
+/* --------------------------------- WooCommerce ------------------------------------- */
+.wp-post-image{
+    width: 100%;
+    height: 100%;
+}
+.card-footer .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-footer .btn i {
+    margin-right: 5px;
+}
+
+.woocommerce-product-gallery{
+    border: solid 1px #ccc;
+    border-radius: 10px;
+    width: 50w;
+	max-width: 500px;
+	margin: 1vh 1vw;
+}
+.product-single-detail{
+    margin-top: 100px;
+}
+.product-content{
+    margin-left: 50px;
+}
+.woocommerce-Tabs-panel--description {
+    display: block !important;
+}
+.product_title{
+    color: rgb(59, 113, 202);
+}
+.view{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    min-height: 200px;
+}
+.card-img-top{
+    width: 100%;
+    height: 100%;
+}
+.card{
+    width: 100%;
+    height: 100%;
+}
+.related-products{
+    color: rgb(59, 113, 202);
+}
+
+.woocommerce-pagination {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.woocommerce-pagination ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.woocommerce-pagination ul li {
+    margin: 0 5px;
+}
+
+.woocommerce-pagination ul li a,
+.woocommerce-pagination ul li span {
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    color: #007bff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.woocommerce-pagination ul li.active span {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.woocommerce-pagination ul li a:hover {
+    background-color: #007bff;
+    color: #fff;
+}
+.hieu-product-shop{
+    width: 100% !important;
+    padding: 0 10px !important;
+}
+.list-menu{
+    flex-wrap: wrap;
+}
+.hieu-li1{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: flex-start !important;
+}
+.hieu-li1>ul>li>a, .hieu-li1>*{
+    width: 100%;
+}
+.sub-hieu, .hieu-sub-sub{
+    display: none;
+}
+.active .sub-hieu,.active .hieu-sub-sub{
+    display: flex !important;
+    flex-direction: column;
+}
+.hieu-toggles{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+}
+.hieu-toggle a{
+    background-color: transparent !important;
+}
+.hieu-toggle i{
+    cursor: pointer;
+}
+/* -------------------------------------- Interface --------------------------------------  */
+@media (min-width: 1500px){
+    .hieu-product-shop .card .view img{
+        width: 100%;
+        height: auto;
+        max-height: 300px;
+        object-fit: contain;
+    }
+    .woocommerce-product-gallery__wrapper .wp-post-image{
+        min-height: 300px;
+        width: 100%;
+        height: auto;
+        max-height: 300px;
+        object-fit: contain;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 1500px){
+    .hieu-product-shop .card .view img{
+        width: 100%;
+        height: auto;
+        max-height: 300px;
+        object-fit: contain;
+    }
+    .woocommerce-product-gallery__wrapper .wp-post-image{
+        min-height: 300px;
+        width: 100%;
+        height: auto;
+        max-height: 300px;
+        object-fit: contain;
+        padding: 10px;
+    }
+}
+
+@media(max-width: 1200px){
+    .customize-support nav.navmenu{
+        display: none !important;
+    }
+    .customize-support.mobile-nav-active nav.navmenu{
+        display: block !important;
+    }
+    .hieu-product-shop .card .view img{
+        width: 100%;
+        height: auto;
+        max-height: 300px;
+        object-fit: contain;
+    }
+    .woocommerce-product-gallery__wrapper .wp-post-image{
+        min-height: 300px;
+        width: 100%;
+        height: auto;
+        max-height: 300px;
+        object-fit: contain;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 991px){
+    .hieu-product-shop .card .view img{
+        width: 100%;
+        height: auto;
+        max-height: 300px;
+        object-fit: contain;
+    }
+    .woocommerce-product-gallery__wrapper .wp-post-image{
+        min-height: 300px;
+        width: 100%;
+        height: auto;
+        max-height: 300px;
+        object-fit: contain;
+        padding: 10px;
+    }
+}
+
+@media(max-width: 768px){
+    .hieu-product-shop, .hieu-container{
+        flex-direction: column !important;
+    }
+    .product-content{
+        margin-left: 0px !important;
+    }
+}
+
+@media (max-width: 490px){
+    .hieu-product-shop .card .view img{
+        width: 100%;
+        height: auto;
+        max-height: 300px;
+        object-fit: contain;
+    }
+    .woocommerce-product-gallery__wrapper .wp-post-image{
+        min-height: 300px;
+        width: 100%;
+        height: auto;
+        max-height: 300px;
+        object-fit: contain;
+        padding: 10px;
+    }
+    .gt_switcher-popup>span{
+        display: none;
+    }
+}
